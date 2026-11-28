@@ -102,7 +102,7 @@ Three interactive dashboards were developed to translate the analytical findings
 
 ---
 
-## ## Business Value & Strategic Implications
+## Business Value & Strategic Implications
 
 This project demonstrates how data analytics and business intelligence can support strategic decision-making in a subscription-based business model. By combining subscription revenue analysis, customer profitability assessment and behavioural churn analysis, the dashboards provide insights into key areas of business performance.
 
