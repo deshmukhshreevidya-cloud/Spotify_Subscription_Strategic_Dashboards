@@ -78,7 +78,7 @@ Three interactive dashboards were developed to translate the analytical findings
 
 **Research Area:** RQ1 – How do subscription plans, overall revenue, and renewal statuses contribute to the platform’s financial performance?
 
-[View Dashboard 1 on Tableau Public](https://public.tableau.com:9443/views/Dashboard1ExecutiveRevenueSubscriptionPerformance/Dashboard1-ExecutiveRevenueSubscriptionPerformance?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View Dashboard 1 on Tableau Public](https://public.tableau.com/app/profile/shree.vidya.deshmukh/viz/Dashboard1ExecutiveRevenueSubscriptionPerformance/Dashboard1-ExecutiveRevenueSubscriptionPerformance)
 
 ### Dashboard 2 – Regional Profitability & Customer Value
 
@@ -88,7 +88,7 @@ Three interactive dashboards were developed to translate the analytical findings
 
 **Research Area:** RQ2 - How does customer engagement relate to estimated Customer Lifetime Value (CLV), and how does this profitability vary across geographic regions and customer segments?
 
-[View Dashboard 2 on Tableau Public](https://public.tableau.com:9443/views/Dashboard2RegionalProfitabilityCustomerValue/Dashboard2-RegionalProbabilityCustomerValue?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View Dashboard 2 on Tableau Public](https://public.tableau.com/app/profile/shree.vidya.deshmukh/viz/Dashboard2RegionalProfitabilityCustomerValue/Dashboard2-RegionalProbabilityCustomerValue)
 
 ### Dashboard 3 – Behavioral Churn & Risk Analysis
 
@@ -98,7 +98,7 @@ Three interactive dashboards were developed to translate the analytical findings
 
 **Research Area:** RQ3 - How do behavioral factors - specifically inactivity and engagement levels - predict churn probability and inform actionable risk segmentation?
 
-[View Dashboard 3 on Tableau Public](https://public.tableau.com:9443/views/Dashboard3BehavioralChurnRiskAnalysis/Dashboard3-BehaviouralChurnRiskAnalysis?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View Dashboard 3 on Tableau Public](https://public.tableau.com/app/profile/shree.vidya.deshmukh/viz/Dashboard3BehavioralChurnRiskAnalysis/Dashboard3-BehaviouralChurnRiskAnalysis)
 
 ---
 
