@@ -1,4 +1,4 @@
-# Spotify_Premium_Strategic_Decision_Support_Dashboard
+# Spotify Premium Strategic Decision Support Dashboard
 ### Subscription Revenue | Customer Profitability | Retention & Churn Analytics
 
 ## Project Overview
@@ -20,6 +20,16 @@ The project follows an end-to-end analytical approach, combining data preparatio
 **Project Type:** MSc Business Analytics – Dissertation Project  
 **Industry:** Music Streaming / Digital Subscription Services  
 **Tools & Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Tableau Public and Microsoft Excel
+
+## Project Highlights
+
+- **4,966 Customer Records:** Analysis of subscription, engagement, financial and behavioural variables.
+- **3 Interactive Tableau Dashboards:** Covering financial performance, customer profitability and churn risk.
+- **Python-Based Analytics:** Data preparation, exploratory analysis, feature engineering and machine learning.
+- **Revenue Analysis:** Evaluation of subscription revenue contribution, with the Family plan accounting for approximately 50.5% of estimated monthly revenue.
+- **Retention Risk Identification:** Identification of 987 customers in the high-risk, low-engagement segment.
+- **3 Research Questions:** Connecting financial performance, customer lifetime value and behavioural churn analysis.
+
 ---
 ## Project Objectives
 
